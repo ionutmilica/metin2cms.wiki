@@ -1,3 +1,1 @@
-Welcome to the metin2cms wiki!
-
-E cam stricat , nu funcţionează registerul , panoul de administare , căutare guild/jucători:)
+E cam stricat , nu funcţionează registerul , panoul de administare , căutare guild/jucători , iar în cazul în care ai deja o bază de date cu multe conturi , posibilitatea să'ţi funcţioneze este de 0% trebuie să o iei de la început cu serverul de metin2
